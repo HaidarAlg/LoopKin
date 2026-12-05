@@ -174,26 +174,3 @@ The validation notebooks run in continuous integration. Releases are archived on
 <!-- TODO (required by JOSS, "specific, not aspirational"): add realised research use, e.g.
 the group projects, theses or papers in which LoopKin produced the kinetic analysis, and
 any external users. JOSS desk-rejects submissions without evidence of research use. -->
-
-# AI usage disclosure
-
-<!-- TODO: JOSS requires the tools and versions, where they were used, the nature and scope
-of assistance, and confirmation that humans reviewed and validated the outputs and made
-the core design decisions. The draft below states what is known; edit it so that it is
-accurate before submission. -->
-
-Generative AI (Claude Opus 5.5, Anthropic, used through Claude Code) was used extensively:
-it wrote most of the source code, tests, validation notebooks, figure-extraction script and
-documentation, and drafted this paper, working from a project brief written by the author.
-The author specified the scope, the methods and the validation targets. Correctness was
-checked against known parameters on synthetic data, against the published results of
-@Gulec2024 and @Hu2016, and by the author's review of [TODO: describe what you reviewed
-and re-derived yourself].
-
-# Acknowledgements
-
-<!-- TODO: funding sources (JOSS requires acknowledging financial support) and people. -->
-
-We thank Fatih Güleç for publishing the anchor study under an open licence.
-
-# References
