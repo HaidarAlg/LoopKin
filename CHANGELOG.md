@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added `CONTRIBUTING.md` (issue reports, development setup, testing, code conventions,
+  adding models and validation data).
+- JOSS paper draft in `paper/`, built to PDF by CI.
+
 ## 0.1.0 — 2026-12-05
 
 First public release.

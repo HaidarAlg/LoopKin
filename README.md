@@ -204,6 +204,11 @@ The test suite (`pytest`, 93 tests) covers all of the above.
   compensation). Use several heating rates and the isoconversional methods whenever
   possible.
 
+## Contributing
+
+Bug reports, data files that break the reader, new methods and validation datasets are
+welcome. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Citing
 
 Please cite the software, [doi:10.5281/zenodo.24852523](https://doi.org/10.5281/zenodo.24852523)
