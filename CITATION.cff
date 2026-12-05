@@ -4,6 +4,8 @@ title: "LoopKin: kinetic analysis of TGA data from chemical looping and CO2 capt
 version: 0.1.0
 date-released: 2026-12-05
 license: MIT
+doi: 10.5281/zenodo.24852523
+repository-code: "https://github.com/HaidarAlg/LoopKin"
 authors:
   - family-names: Al-Musawi
     given-names: H.

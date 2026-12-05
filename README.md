@@ -1,5 +1,8 @@
 # LoopKin
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24852523.svg)](https://doi.org/10.5281/zenodo.24852523)
+[![tests](https://github.com/HaidarAlg/LoopKin/actions/workflows/tests.yml/badge.svg)](https://github.com/HaidarAlg/LoopKin/actions/workflows/tests.yml)
+
 **Kinetic analysis of TGA data from chemical-looping and CO₂-capture experiments.**
 
 LoopKin takes raw thermogravimetric (TGA) exports and converts them to extent of
@@ -203,8 +206,9 @@ The test suite (`pytest`, 93 tests) covers all of the above.
 
 ## Citing
 
-Please cite the software (see `CITATION.cff`; a Zenodo DOI is minted for each release) and
-the anchor paper.
+Please cite the software, [doi:10.5281/zenodo.24852523](https://doi.org/10.5281/zenodo.24852523)
+(this DOI covers all versions; Zenodo mints a version DOI for each release, see `CITATION.cff`),
+and the anchor paper.
 
 ## License
 
