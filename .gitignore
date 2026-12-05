@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+loopkin_demo/
+report/
+.venv/
+
+# Source PDFs are not redistributed (paper: doi:10.1016/j.fuel.2024.132911)
+*.pdf

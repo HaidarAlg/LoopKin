@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use LoopKin, please cite the software and the anchor paper below."
+title: "LoopKin: kinetic analysis of TGA data from chemical looping and CO2 capture experiments"
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+authors:
+  - family-names: Al-Musawi
+    given-names: H.
+keywords:
+  - thermogravimetric analysis
+  - solid-state kinetics
+  - chemical looping
+  - oxygen carriers
+  - isoconversional methods
+references:
+  - type: article
+    authors:
+      - family-names: Güleç
+        given-names: Fatih
+    title: "Kinetic analysis of solid fuel combustion in chemical looping for clean energy conversion"
+    journal: Fuel
+    volume: 378
+    start: 132911
+    year: 2024
+    doi: 10.1016/j.fuel.2024.132911
+  - type: article
+    authors:
+      - family-names: Vyazovkin
+        given-names: Sergey
+    title: "ICTAC Kinetics Committee recommendations for performing kinetic computations on thermal analysis data"
+    journal: Thermochimica Acta
+    volume: 520
+    start: 1
+    end: 19
+    year: 2011
+    doi: 10.1016/j.tca.2011.03.034

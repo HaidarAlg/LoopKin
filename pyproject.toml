@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loopkin"
+version = "0.1.0"
+description = "Kinetic analysis of TGA data from chemical looping and CO2 capture experiments"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "H. Al-Musawi" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.4", "matplotlib>=3.5"]
+keywords = ["thermogravimetric analysis", "TGA", "kinetics", "chemical looping",
+            "oxygen carrier", "isoconversional", "CO2 capture"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "nbformat", "nbconvert", "ipykernel", "pymupdf"]
+
+[project.scripts]
+loopkin = "loopkin.cli:main"
+
+[project.urls]
+"Anchor paper" = "https://doi.org/10.1016/j.fuel.2024.132911"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
