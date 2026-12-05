@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.0 — 2026-12-05
+
+First public release.
 
 - **Validation on the paper's own curves.** `validation/extract_gulec2024_figures.py`
   recovers the exact chart data from the vector figures of Güleç (2024): 15 full runs, α(t),
@@ -18,11 +20,6 @@
   (`stefan_tube_flux`, `max_external_rate`, with a surface mole fraction for O₂ release),
   purge dilution (`bulk_mole_fraction`), and the chemical/transport resistance split
   (`resistance_split`). `synthetic.transfer_limited_run` is new.
-
-## 0.1.0 — 2026-12-05
-
-First release.
-
 - Loader for TRIOS, Proteus, STARe and CSV exports with unit detection; blank/buoyancy
   correction; smoothing; derivatives on non-uniform grids.
 - α definitions from Güleç (2024) Eqs. 1–3, plus oxygen-carrier capacity forms.
