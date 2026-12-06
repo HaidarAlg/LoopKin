@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 — 2026-12-06
+
+- Container image `ghcr.io/haidaralg/loopkin`, built, smoke-tested and published by CI on every release.
+- Author metadata corrected to Haidar Algifari (package, licence, citation, Zenodo and paper).
 
 - Added `CONTRIBUTING.md` (issue reports, development setup, testing, code conventions,
   adding models and validation data).

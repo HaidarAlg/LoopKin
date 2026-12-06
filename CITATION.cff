@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use LoopKin, please cite the software and the anchor paper below."
 title: "LoopKin: kinetic analysis of TGA data from chemical looping and CO2 capture experiments"
-version: 0.1.0
-date-released: 2026-12-05
+version: 0.1.1
+date-released: 2026-12-06
 license: MIT
 doi: 10.5281/zenodo.24852523
 repository-code: "https://github.com/HaidarAlg/LoopKin"
 authors:
-  - family-names: Al-Musawi
-    given-names: H.
+  - family-names: Algifari
+    given-names: Haidar
 keywords:
   - thermogravimetric analysis
   - solid-state kinetics

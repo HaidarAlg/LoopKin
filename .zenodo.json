@@ -2,7 +2,7 @@
   "title": "LoopKin: kinetic analysis of TGA data from chemical looping and CO2 capture experiments",
   "upload_type": "software",
   "description": "Open-source Python toolkit that converts raw thermogravimetric data into extent of reaction, fits solid-state kinetic models and isoconversional methods, and reports activation energy, pre-exponential factor and mechanism with confidence intervals and diagnostics. Includes a chemical-looping layer: multi-stage and multi-cycle segmentation, carrier cycle tracking, mechanism-change detection and mass-transfer checks. Validated against Güleç (2024), Fuel 378, 132911.",
-  "creators": [{"name": "Al-Musawi, H."}],
+  "creators": [{"name": "Algifari, Haidar", "affiliation": "University of Nottingham"}],
   "license": "MIT",
   "keywords": ["thermogravimetric analysis", "kinetics", "chemical looping", "oxygen carrier", "CO2 capture"],
   "related_identifiers": [

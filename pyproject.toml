@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "loopkin"
-version = "0.1.0"
+version = "0.1.1"
 description = "Kinetic analysis of TGA data from chemical looping and CO2 capture experiments"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "H. Al-Musawi" }]
+authors = [{ name = "Haidar Algifari" }]
 requires-python = ">=3.9"
 dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.4", "matplotlib>=3.5"]
 keywords = ["thermogravimetric analysis", "TGA", "kinetics", "chemical looping",

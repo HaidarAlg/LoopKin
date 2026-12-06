@@ -36,6 +36,19 @@ pip install -e ".[dev]"     # + pytest and notebook tools
 
 It requires Python ≥ 3.9 with numpy, scipy, pandas and matplotlib.
 
+### Container
+
+A ready-to-run image is published to the GitHub Container Registry for every release, so no Python setup is needed:
+
+```bash
+docker run --rm ghcr.io/haidaralg/loopkin --version
+docker run --rm -v "$PWD:/data" ghcr.io/haidaralg/loopkin demo --out demo/
+docker run --rm -v "$PWD:/data" ghcr.io/haidaralg/loopkin clc runs/*.csv --model R3 --mf 18.8 --out report/
+```
+
+The working directory is mounted at `/data`, so input files and the report folder are read and written there.
+Pin a version with a tag such as `ghcr.io/haidaralg/loopkin:0.1.1`.
+
 ## Quick start
 
 ### Command line

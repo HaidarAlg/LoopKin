@@ -9,7 +9,7 @@ Typical use::
     res.save("report/")
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from .io import TGARun, read_tga, read_many  # noqa: E402
 from .models import MODELS, DEFAULT_MODELS, get_model, avrami_model  # noqa: E402

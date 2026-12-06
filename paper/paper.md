@@ -8,11 +8,11 @@ tags:
   - oxygen carriers
   - isoconversional methods
 authors:
-  - name: H. Al-Musawi            # TODO: full given name(s) as they should appear
+  - name: Haidar Algifari
     orcid: 0000-0000-0000-0000    # TODO: your ORCID iD
     affiliation: 1
 affiliations:
-  - name: TODO Department, University, Country   # TODO
+  - name: University of Nottingham, United Kingdom
     index: 1
 date: 5 December 2026
 bibliography: paper.bib
