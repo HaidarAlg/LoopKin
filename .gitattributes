@@ -1,0 +1,3 @@
+# The notebooks in validation/ are generated reports (validation/build_*notebook.py);
+# count the package as Python in the language statistics.
+*.ipynb linguist-documentation
